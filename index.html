@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ORVÉNZA — Contemporary luxury fashion. Discover timeless style and premium essentials.">
+  <title>ORVÉNZA | Luxury Fashion</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<div class="announcement">
+  COMPLIMENTARY SHIPPING ON SELECT ORDERS
+</div>
+
+<header>
+  <a href="#home" class="logo">ORVÉNZA<span>.</span></a>
+
+  <nav id="navigation">
+    <a href="#home">Home</a>
+    <a href="#collections">Collections</a>
+    <a href="#shop">Shop</a>
+    <a href="#about">Our Story</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="header-right">
+    <button class="cart-button" onclick="openCart()">
+      BAG (<span id="cart-count">0</span>)
+    </button>
+    <button class="menu-button" onclick="toggleMenu()">☰</button>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="eyebrow">THE ART OF MODERN LUXURY</p>
+    <h1>WEAR<br><span>YOUR</span><br>LEGACY.</h1>
+    <p>
+      Designed for those who move differently.
+      Discover a new expression of confidence,
+      individuality and timeless style.
+    </p>
+    <a href="#shop" class="gold-button">EXPLORE THE COLLECTION</a>
+  </div>
+</section>
+
+<section class="section" id="collections">
+  <div class="section-heading">
+    <p class="eyebrow">CURATED FOR YOU</p>
+    <h2>Discover Your Style</h2>
+    <p>Distinctive pieces. Effortless expression.</p>
+  </div>
+
+  <div class="categories">
+    <a href="#shop" class="category">
+      <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85" alt="Women's fashion">
+      <div class="category-overlay">
+        <h3>Womenswear</h3>
+        <span>EXPLORE COLLECTION →</span>
+      </div>
+    </a>
+
+    <a href="#shop" class="category">
+      <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=900&q=85" alt="Men's fashion">
+      <div class="category-overlay">
+        <h3>Menswear</h3>
+        <span>EXPLORE COLLECTION →</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="section shop" id="shop">
+  <div class="section-heading">
+    <p class="eyebrow">THE ORVÉNZA EDIT</p>
+    <h2>Selected Pieces</h2>
+    <p>Everyday essentials. Elevated design.</p>
+  </div>
+
+  <div class="products">
+
+    <article class="product-card">
+      <div class="product-image">
+        <span class="product-tag">NEW ARRIVAL</span>
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=85" alt="Signature outfit">
+      </div>
+      <div class="product-info">
+        <h3>Signature Ensemble</h3>
+        <p>Modern collection</p>
+        <div class="product-bottom">
+          <span class="price">₦45,000</span>
+          <button class="add-cart" onclick="addToCart('Signature Ensemble',45000)">ADD TO BAG</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-image">
+        <span class="product-tag">BESTSELLER</span>
+        <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=700&q=85" alt="Premium shirt">
+      </div>
+      <div class="product-info">
+        <h3>Essential Shirt</h3>
+        <p>Premium essentials</p>
+        <div class="product-bottom">
+          <span class="price">₦28,000</span>
+          <button class="add-cart" onclick="addToCart('Essential Shirt',28000)">ADD TO BAG</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1548126032-079a0fb0099d?auto=format&fit=crop&w=700&q=85" alt="Streetwear outfit">
+      </div>
+      <div class="product-info">
+        <h3>Classic Streetwear</h3>
+        <p>Urban collection</p>
+        <div class="product-bottom">
+          <span class="price">₦38,000</span>
+          <button class="add-cart" onclick="addToCart('Classic Streetwear',38000)">ADD TO BAG</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&q=85" alt="Luxury fashion">
+      </div>
+      <div class="product-info">
+        <h3>Evening Statement</h3>
+        <p>Signature collection</p>
+        <div class="product-bottom">
+          <span class="price">₦55,000</span>
+          <button class="add-cart" onclick="addToCart('Evening Statement',55000)">ADD TO BAG</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=700&q=85" alt="Premium jacket">
+      </div>
+      <div class="product-info">
+        <h3>Urban Jacket</h3>
+        <p>Outerwear collection</p>
+        <div class="product-bottom">
+          <span class="price">₦65,000</span>
+          <button class="add-cart" onclick="addToCart('Urban Jacket',65000)">ADD TO BAG</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=85" alt="Fashion collection">
+      </div>
+      <div class="product-info">
+        <h3>Everyday Elegance</h3>
+        <p>Contemporary collection</p>
+        <div class="product-bottom">
+          <span class="price">₦42,000</span>
+          <button class="add-cart" onclick="addToCart('Everyday Elegance',42000)">ADD TO BAG</button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <div class="view-all">
+    <a href="#contact" class="dark-button">ENQUIRE ABOUT THE COLLECTION</a>
+  </div>
+</section>
+
+<section class="editorial">
+  <div class="editorial-content">
+    <p class="eyebrow">THE ORVÉNZA EXPERIENCE</p>
+    <h2>Style Is<br>Personal.</h2>
+    <p>
+      Fashion goes beyond what you wear.
+      It is how you express yourself, how you move
+      and how you leave your mark.
+    </p>
+    <a href="#about" class="gold-button">DISCOVER OUR STORY</a>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="about">
+    <p class="eyebrow">OUR PHILOSOPHY</p>
+    <h2>More Than Fashion.</h2>
+    <p>
+      ORVÉNZA is built around the idea that personal style
+      should never be ordinary. We celebrate individuality,
+      confidence and contemporary design. Our vision is to
+      bring together timeless inspiration and modern
+      expression through fashion that makes every moment count.
+    </p>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <p class="eyebrow">LET'S CONNECT</p>
+  <h2>Make It Yours.</h2>
+  <p>Have a question about our collection? We'd love to hear from you.</p>
+  <a class="dark-button" href="mailto:hello@orvenza.com">CONTACT ORVÉNZA</a>
+</section>
+
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="#home" class="logo">ORVÉNZA<span>.</span></a>
+      <p>
+        Contemporary fashion. Timeless expression.
+        Discover a style that speaks without saying a word.
+      </p>
+    </div>
+
+    <div class="footer-column">
+      <h4>EXPLORE</h4>
+      <a href="#home">Home</a>
+      <a href="#collections">Collections</a>
+      <a href="#shop">Shop</a>
+      <a href="#about">Our Story</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>INFORMATION</h4>
+      <a href="#contact">Contact</a>
+      <a href="mailto:hello@orvenza.com">Email Us</a>
+      <a href="#contact">Customer Support</a>
+      <p>Phone: <a href="tel:08141976245">08141976245</a></p>
+    </div>
+  </div>
+
+  <div class="copyright">
+    © 2026 ORVÉNZA. ALL RIGHTS RESERVED.
+  </div>
+</footer>
+
+<div class="cart-backdrop" id="cart-backdrop" onclick="closeCart()"></div>
+
+<aside class="cart-panel" id="cart-panel">
+  <div class="cart-heading">
+    <h2>Your Shopping Bag</h2>
+    <button class="close-cart" onclick="closeCart()">×</button>
+  </div>
+
+  <div id="cart-items">
+    <p class="empty-cart">Your bag is currently empty.</p>
+  </div>
+
+  <div class="cart-total">
+    <span>Total</span>
+    <span id="cart-total">₦0</span>
+  </div>
+
+  <button class="checkout" onclick="checkout()">CHECKOUT VIA EMAIL</button>
+</aside>
+
+</body>
+</html>
